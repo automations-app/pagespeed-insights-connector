@@ -18,5 +18,7 @@
     "connector"
   ],
   "mcpServers": "./.mcp.json",
-  "license": "MIT"
+  "license": "MIT",
+  "privacyPolicyUrl": "https://automations.app/privacy/",
+  "icon": "./.claude-plugin/icon.png"
 }

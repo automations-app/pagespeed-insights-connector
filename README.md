@@ -34,6 +34,10 @@ The connector is read-only: it cannot edit your website, configure your hosting,
 - How do mobile and desktop Lighthouse results differ?
 - What should we prioritize before our next website release?
 
+## Privacy
+
+[Privacy Policy](https://automations.app/privacy/)
+
 ## Related projects
 
 - [Automations.app MCP](https://github.com/automations-app/mcp)
