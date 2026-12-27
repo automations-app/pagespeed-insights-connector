@@ -42,7 +42,8 @@ The connector is read-only: it cannot edit your website, configure your hosting,
 
 - [Automations.app MCP](https://github.com/automations-app/mcp)
 - [Connector catalog](https://github.com/automations-app/connectors)
-- [Google PageSpeed Insights documentation](https://developers.google.com/speed/docs/insights/v5/get-started)
+- [Documentation: PageSpeed Insights integration](https://automations.app/data-sources/pagespeed-insights/)
+- [Google PageSpeed developer reference](https://developers.google.com/speed/docs/insights/v5/get-started)
 
 This repository is a connector-only Claude plugin bundle for the hosted Automations.app gateway. It contains a remote MCP declaration and no skills, commands, agents, or hooks. Available tools are determined by the gateway's current authorized workspace capabilities. The bundle uses the shared gateway rather than a separate PageSpeed-only server; directory review is pending. PageSpeed Insights and Lighthouse are Google technologies. This integration is independently provided by Automations.app and is not affiliated with or endorsed by Google.
 

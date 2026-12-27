@@ -20,5 +20,6 @@
   "mcpServers": "./.mcp.json",
   "license": "MIT",
   "privacyPolicyUrl": "https://automations.app/privacy/",
-  "icon": "./.claude-plugin/icon.png"
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://automations.app/data-sources/pagespeed-insights/"
 }
