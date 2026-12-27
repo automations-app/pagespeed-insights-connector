@@ -17,5 +17,6 @@
     "mcp",
     "connector"
   ],
-  "mcpServers": "./.mcp.json"
+  "mcpServers": "./.mcp.json",
+  "license": "MIT"
 }
