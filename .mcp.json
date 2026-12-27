@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "automations-pagespeed": {
+      "type": "http",
+      "url": "https://mcp.automations.app/mcp"
+    }
+  }
+}

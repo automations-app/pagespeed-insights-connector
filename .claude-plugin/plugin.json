@@ -1,0 +1,21 @@
+{
+  "name": "pagespeed-insights-connector",
+  "displayName": "PageSpeed Insights Connector by Automations.app",
+  "version": "1.0.0",
+  "description": "Connect PageSpeed Insights to your AI agent via https://automations.app/. Read authorized website performance reports, Lighthouse scores, and suggested improvements through the unified Automations.app MCP gateway. Read-only. Independently provided by Automations.app; not affiliated with or endorsed by Google.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/automations-app/pagespeed-insights-connector",
+  "keywords": [
+    "pagespeed",
+    "lighthouse",
+    "website-performance",
+    "seo",
+    "mcp",
+    "connector"
+  ],
+  "mcpServers": "./.mcp.json"
+}
