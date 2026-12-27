@@ -38,6 +38,10 @@ The connector is read-only: it cannot edit your website, configure your hosting,
 
 [Privacy Policy](https://automations.app/privacy/)
 
+## Support
+
+[Automations.app Help Center](https://automations.app/help-center/)
+
 ## Related projects
 
 - [Automations.app MCP](https://github.com/automations-app/mcp)
